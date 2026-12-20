@@ -3,10 +3,10 @@
   "owner": "N6REJ",
   "repo": "mod_curseforge_generator",
   "visibility": "public",
-  "generatedAt": "2026-12-19T03:10:19.599Z",
+  "generatedAt": "2026-12-20T02:53:47.285Z",
   "stats": {
     "total": 45,
-    "day": 8,
+    "day": 0,
     "week": 9,
     "month": 18
   },
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 59,
+    "count": 60,
     "firstDate": "2026-10-22",
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-20",
     "series": {
       "2026-10-22": 0,
       "2026-10-23": 11,
@@ -79,7 +79,8 @@
       "2026-12-16": 36,
       "2026-12-17": 36,
       "2026-12-18": 37,
-      "2026-12-19": 45
+      "2026-12-19": 45,
+      "2026-12-20": 45
     }
   },
   "profile": {
